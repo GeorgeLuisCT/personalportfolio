@@ -1,36 +1,94 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfolio Profesional - Jorge Castrejon
 
-## Getting Started
+![Portfolio Preview](./public/images/photo_profile.png)
 
-First, run the development server:
+Este es el repositorio oficial de mi portafolio personal, desarrollado con las últimas tecnologías web para ofrecer una experiencia de usuario rápida, moderna y visualmente atractiva.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+🔗 **Demo en vivo:** [https://jorgecastrejon.dev](https://jorgecastrejon.dev) *(Reemplazar con tu URL final de Vercel)*
+
+## 🚀 Tecnologías
+
+El proyecto está construido sobre un stack moderno para asegurar rendimiento y escalabilidad:
+
+*   **[Next.js 16](https://nextjs.org/)**: Framework de React para producción (App Router).
+*   **[TypeScript](https://www.typescriptlang.org/)**: Tipado estático para un código robusto.
+*   **[Tailwind CSS](https://tailwindcss.com/)**: Estilizado rápido y flexible.
+*   **[Framer Motion](https://www.framer.com/motion/)**: Librería para animaciones complejas y fluidas.
+*   **[React Icons](https://react-icons.github.io/react-icons/)**: Iconografía diversa y optimizada.
+
+## ✨ Características
+
+*   **Diseño Premium Dark Mode**: Interfaz oscura moderna con gradientes y efectos de vidrio (glassmorphism).
+*   **Responsive Design**: Totalmente optimizado para móviles, tablets y escritorio.
+*   **Animaciones Suaves**: Transiciones de página, efectos hover y elementos interactivos.
+*   **SEO Optimizado**: Metadatos dinámicos, Open Graph, Sitemap y Robots.txt configurados.
+*   **Gestión de Proyectos**: Carrusel de imágenes automático y modales informativos para detalles de proyectos.
+*   **Internacionalización**: Contenido completamente en español.
+
+## 🛠️ Instalación y Desarrollo Local
+
+Sigue estos pasos para clonar y ejecutar el proyecto en tu máquina local:
+
+1.  **Clonar el repositorio**:
+    ```bash
+    git clone https://github.com/GeorgeLuisCT/personalportfolio.git
+    cd personalportfolio
+    ```
+
+2.  **Instalar dependencias**:
+    ```bash
+    npm install
+    # o
+    yarn install
+    ```
+
+3.  **Ejecutar el servidor de desarrollo**:
+    ```bash
+    npm run dev
+    ```
+
+4.  Abre [http://localhost:3000](http://localhost:3000) en tu navegador.
+
+## 📦 Despliegue en Vercel
+
+Este proyecto está optimizado para ser desplegado en [Vercel](https://vercel.com), la plataforma de los creadores de Next.js.
+
+### Pasos para desplegar:
+
+1.  Sube tu código a un repositorio de GitHub.
+2.  Crea una cuenta en Vercel e inicia sesión.
+3.  Haz clic en **"Add New Project"** e importa tu repositorio.
+4.  Vercel detectará automáticamente que es un proyecto Next.js.
+5.  Haz clic en **"Deploy"**.
+
+¡Y listo! Vercel te proporcionará una URL y dominios automáticos (ej. `.vercel.app`) con SSL gratuito.
+
+### Variables de Entorno
+
+Actualmente, el proyecto no requiere variables de entorno `.env` para su funcionalidad básica.
+
+## 📂 Estructura del Proyecto
+
+```
+personalportfolio/
+├── public/              # Archivos estáticos (imágenes, CV, iconos)
+├── src/
+│   ├── app/             # Rutas y layouts (Next.js App Router)
+│   │   ├── globals.css  # Estilos globales y Tailwind
+│   │   ├── layout.tsx   # Layout principal y SEO
+│   │   └── page.tsx     # Página de inicio
+│   └── components/      # Componentes reutilizables (Hero, Projects, etc.)
+├── tailwind.config.ts   # Configuración de Tailwind y Temas
+└── ...
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📬 Contacto
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Si te interesa mi trabajo o quieres colaborar, ¡contáctame!
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+*   **LinkedIn**: [Jorge Castrejon](https://www.linkedin.com/in/jorge-castrejon-tarrillo-680048333)
+*   **GitHub**: [GeorgeLuisCT](https://github.com/GeorgeLuisCT)
+*   **Email**: [georgeluisct19@gmail.com](mailto:georgeluisct19@gmail.com)
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+© 2026 Jorge Castrejon. Creado con Next.js & Tailwind.
